@@ -1,0 +1,7 @@
+{
+  "name": "Muse & Metrics",
+  "description": "A minimalist, stylish dashboard for real-time cultural/finance/tech news, entertainment tracking, and creative inspiration logging.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
